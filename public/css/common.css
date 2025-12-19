@@ -1,4 +1,8 @@
 /* Basic styles */
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: 'Montserrat', sans-serif;
     line-height: 1.6;
@@ -164,7 +168,7 @@ nav {
 }
 
 #edit-booking-branch-form input, #edit-delivery-branch-form input {
-    width: 100%;
+    width: calc(100% - 24px);
     padding: 12px;
     margin-bottom: 15px;
     border: 1px solid #ccc;

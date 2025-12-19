@@ -241,4 +241,17 @@
         display: block;
     }
 
+    /* Admin Dashboard Responsive */
+    #add-booking-branch-form, #add-delivery-branch-form {
+        flex-direction: column;
+    }
+
+    .branch-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .branch-actions {
+        margin-top: 15px;
+    }
 }

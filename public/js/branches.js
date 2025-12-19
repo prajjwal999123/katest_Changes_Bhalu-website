@@ -22,8 +22,8 @@ document.addEventListener('DOMContentLoaded', async () => {
                         <h3>${branch.name}</h3>
                     </div>
                     <p><i class="fas fa-map-marker-alt"></i>${branch.address}</p>
-                    <p><i class="fas fa-phone-alt"></i>${branch.phone}</p>
-                    <p><i class="fas fa-user-tie"></i>Contact: ${branch.contactPerson}</p>
+                    <p><i class="fas fa-phone"></i>${branch.phone}</p>
+                    <p><i class="fas fa-user-tie"></i>Contact: ${branch.contactPerson || 'N/A'}</p>
                     <a href="${branch.location}" target="_blank">Get Directions</a>
                 `;
                 bookingGrid.appendChild(card);

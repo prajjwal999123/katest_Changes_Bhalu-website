@@ -59,16 +59,21 @@
 
 #add-booking-branch-form, #add-delivery-branch-form {
     display: flex;
+    flex-wrap: wrap;
     gap: 15px;
     margin-bottom: 30px;
 }
 
 #add-booking-branch-form input, #add-delivery-branch-form input {
-    flex: 1;
+    flex: 1 1 200px;
     padding: 12px;
     border: 1px solid #ccc;
     border-radius: 5px;
     font-size: 16px;
+}
+
+#add-booking-branch-form button, #add-delivery-branch-form button {
+    flex-basis: 100%;
 }
 
 .admin-branch-list {

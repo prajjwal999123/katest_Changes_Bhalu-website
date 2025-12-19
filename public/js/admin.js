@@ -58,6 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                             <h3>${branch.name}</h3>
                                             <p><b>Address :-</b> ${branch.address}</p>
                                             <p><b>Phone No. :-</b> ${branch.phone}</p>
+                                            <p><b>Contact Person :-</b> ${branch.contactPerson || 'N/A'}</p>
                                             ${locationLink}
                                         </div>
                                         <div class="branch-actions">
@@ -76,6 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     name: document.getElementById('booking-branch-name').value,
                     address: document.getElementById('booking-branch-address').value,
                     phone: document.getElementById('booking-branch-phone').value,
+                    contactPerson: document.getElementById('booking-branch-contact').value,
                     location: document.getElementById('booking-branch-location').value
                 });
                 renderAdminBookingBranches();
@@ -99,6 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         document.getElementById('edit-booking-branch-name').value = branch.name;
                         document.getElementById('edit-booking-branch-address').value = branch.address;
                         document.getElementById('edit-booking-branch-phone').value = branch.phone;
+                        document.getElementById('edit-booking-branch-contact').value = branch.contactPerson || '';
                         document.getElementById('edit-booking-branch-location').value = branch.location || '';
                         editBookingBranchPopup.style.display = 'flex';
                     }
@@ -114,6 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     name: document.getElementById('edit-booking-branch-name').value,
                     address: document.getElementById('edit-booking-branch-address').value,
                     phone: document.getElementById('edit-booking-branch-phone').value,
+                    contactPerson: document.getElementById('edit-booking-branch-contact').value,
                     location: document.getElementById('edit-booking-branch-location').value
                 });
                 renderAdminBookingBranches();
